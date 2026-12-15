@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.10.3](https://github.com/matzegebbe/web-jwks-validator/compare/v0.10.2...v0.10.3) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** bump actions/setup-go from 7.0.0 to 7.1.0 ([#128](https://github.com/matzegebbe/web-jwks-validator/issues/128)) ([f42ecb3](https://github.com/matzegebbe/web-jwks-validator/commit/f42ecb34df3ee285cfb315031f2f5692af7daec3))
+* **deps:** bump alpine from 3.24.4 to 3.25.0 ([#130](https://github.com/matzegebbe/web-jwks-validator/issues/130)) ([dc49414](https://github.com/matzegebbe/web-jwks-validator/commit/dc494140575e9d173dd7bc590dc0770ce9dc3c41))
+* **deps:** bump golang from 1.27.4-alpine3.24 to 1.27.5-alpine3.24 ([#132](https://github.com/matzegebbe/web-jwks-validator/issues/132)) ([18d3bd5](https://github.com/matzegebbe/web-jwks-validator/commit/18d3bd5b8dcdf8f016a81e83b25955f43e6b021d))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.2 ([#131](https://github.com/matzegebbe/web-jwks-validator/issues/131)) ([6b277de](https://github.com/matzegebbe/web-jwks-validator/commit/6b277de57f29d41813790209530c2f5db6cbe756))
+
 ## [0.10.2](https://github.com/matzegebbe/web-jwks-validator/compare/v0.10.1...v0.10.2) (2026-11-16)
 
 
