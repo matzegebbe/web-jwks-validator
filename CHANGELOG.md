@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.10.4](https://github.com/matzegebbe/web-jwks-validator/compare/v0.10.3...v0.10.4) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** bump alpine from 3.25.0 to 3.25.1 ([#135](https://github.com/matzegebbe/web-jwks-validator/issues/135)) ([17e4d2a](https://github.com/matzegebbe/web-jwks-validator/commit/17e4d2a57af5e1bec60d589fd0bae6608d84ae56))
+* **deps:** bump googleapis/release-please-action from 5.0.2 to 5.0.3 ([#133](https://github.com/matzegebbe/web-jwks-validator/issues/133)) ([2860884](https://github.com/matzegebbe/web-jwks-validator/commit/28608841a90950ca3de830cfd683fc0fc1cad7cb))
+
 ## [0.10.3](https://github.com/matzegebbe/web-jwks-validator/compare/v0.10.2...v0.10.3) (2026-12-15)
 
 
